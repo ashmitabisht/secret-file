@@ -485,6 +485,20 @@ footer strong {
     transition-duration: .01ms !important;
   }
 }
+  .surprise-content {
+    display: none;
+    margin-top: 20px;
+}
+
+.surprise-content.show {
+    display: block;
+}
+
+.surprise-content video {
+    max-width: 100%;
+    width: 400px;
+    border-radius: 15px;
+}
 </style>
 </head>
 
@@ -697,24 +711,13 @@ I Love You So Much Buddhu Baby. 💗</p>
   Unlock your surprise ♡
 </button>
 
-      <div class="surprise-message" id="surpriseMessage" aria-live="polite">
-        <h3>Surprise! 💗</h3>
+      <div id="surpriseMessage" class="surprise-content">
+    <h2>A Little Surprise for You ❤️</h2>
 
-        <p>
-          If I could give you one thing, it would be the chance to see
-          yourself through my eyes — so you could understand how special
-          you are to me.
-        </p>
-
-        <p>
-          Mujhe nahi lagta mujhe koi itna pyar kar payega jitna tum mujhe karte ho baby.
-          Mai bahot lucky feel karti hu ki mujhe itna pyar karne wala or caring boyfriend(husband) mila.
-          I Love You So Much Baby. ♡
-
-        </p>
-
-        <strong>Sending you the biggest bundle of hearts! ♡</strong>
-      </div>
+    <video controls width="100%">
+        <source src="surprise.mp4" type="video/mp4">
+    </video>
+</div>
     </div>
   </section>
 
