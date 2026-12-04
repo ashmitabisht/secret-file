@@ -241,12 +241,22 @@ h1 em {
   font-size: 1.2rem;
 }
 
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  max-width: 1050px;
-  margin: auto;
+.photo-gallery {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 15px 5px;
+    scroll-snap-type: x mandatory;
+}
+
+.photo-gallery img {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    flex-shrink: 0;
+    scroll-snap-align: center;
 }
 
 .photo-card {
@@ -256,6 +266,8 @@ h1 em {
   box-shadow: 0 12px 32px #b1506f1f;
   transform: rotate(var(--tilt));
   transition: transform .25s;
+  min-width: 320px;
+  scroll-snap-align: center;
 }
 
 .photo-card:hover {
@@ -265,7 +277,7 @@ h1 em {
 .photo-card img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 350px;
   object-fit: cover;
   border-radius: 5px;
   background: #ffdce6;
